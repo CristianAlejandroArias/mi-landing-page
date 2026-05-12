@@ -1,0 +1,33 @@
+body {
+    background-color: #f0f2f5; /* Un gris muy claro */
+    font-family: Arial, sans-serif;
+    text-align: center; /* Esto centrará tus textos e imágenes */
+    padding: 50px;
+}
+
+h1 {
+    color: #0d0adf; /* Un azul oscuro elegante */
+}
+
+img {
+    width: 500px; /* Ajusta este número según lo que necesites */
+    height: auto; /* Mantiene la proporción para que no se deforme */
+    border-radius: 15px; /* Opcional: redondea un poco las esquinas */
+    margin: 20px 0; /* Da espacio arriba y abajo de la imagen */
+}
+
+.boton-principal {
+    display: inline-block;
+    background-color: #3498db; /* Un azul vibrante */
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none; /* Quita el subrayado */
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: background-color 0.3s; /* Efecto suave al pasar el mouse */
+}
+
+.boton-principal:hover {
+    background-color: #2980b9; /* Se oscurece al pasar el cursor */
+}
